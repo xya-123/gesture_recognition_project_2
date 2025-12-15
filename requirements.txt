@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+matplotlib
+scikit-learn
+gradio
+numpy
+pillow
+# 注意：torch 建议使用上面的命令行单独安装以匹配 CUDA 版本
